@@ -7,3 +7,4 @@ This wiki will try to cover the following aspects:
 * Basic UNIX commands
 * System tools
 * Useful commands for bioinformatics
+* Basic bash scripting
