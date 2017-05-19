@@ -4,7 +4,7 @@ This is a guide for useful commands to make the most out of your experience usin
 
 This wiki will try to cover the following aspects:
 
-* Basic UNIX commands
+* Basic terminal commands
 * System tools
 * Useful commands for bioinformatics
 * Basic bash scripting
